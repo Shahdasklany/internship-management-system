@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Internship System</title>
+        <link rel="stylesheet" href="style.css">
+    </head>
+<body>
+<div class="container">
+    <h2>Internship Management System</h2>
+
+    <div class="form">
+        
+        <label>Name:</label>
+        <input type="text" placeholder="ex: Malak Eldakror" id="txtName">
+        <span id="nameError" class="error"></span>
+
+        <label>College:</label>
+        <select id="txtCollege">
+            <option value="">Select</option>
+            <option value="computerScience">Computer Science</option>
+            <option value="computersAndInformation">Computers and Information</option>
+            <option value="informationSystems">Information Systems</option>
+            <option value="AI">Artificial Intelligence</option>
+            <option value="engineering">Engineering</option>
+        </select>
+        <span id="collegeError" class="error"></span>
+
+        <label>Year of study:</label>
+        <select id="txtYear">
+            <option value="">Select</option>
+            <option value="first">First Year</option>
+            <option value="second">Second Year</option>
+            <option value="third">Third Year</option>
+            <option value="fourth">Fourth Year</option>
+            <option value="fifth">Fifth Year</option>
+        </select>
+        <span id="yearError" class="error"></span>
+
+        <label>Track:</label>
+        <select id="txtTrack">
+            <option value="">Select</option>
+            <option value="react">React JS</option>
+            <option value="uiux">UI/UX</option>
+            <option value="backend">Back-end</option>
+            <option value="flutter">Flutter</option>
+            <option value="python">Python development</option>
+            <option value="testing">Software Testing</option>
+        </select>
+        <span id="trackError" class="error"></span>
+
+        <button class="submitBtn" id="btnAdd">
+            Add Student
+        </button>
+    </div>        
+    <hr>
+
+    <label>Sort:</label>
+    <select id="sortSelect">
+        <option value="all">All</option>
+        <option value="name">Name</option>
+        <option value="track">Track</option>
+    </select>
+
+    <label>Filter:</label>
+    <select id="filterSelect">
+        <option value="all">All</option>
+        <option value="older">The Fourth/Fifth Year</option>
+        <option value="younger">The First/ Second/ Third Year</option>
+    </select>
+    <br> <br>
+
+    <table id="studentTable">
+    
+        <thead>
+            <tr>
+                <th>Name</th>
+                <th>Id</th>
+               <th>College</th> 
+               <th>Year of study</th> 
+                <th>Track</th>
+                <th>Remove</th>                
+            </tr>
+        </thead>
+
+        <tbody id="tableBody">
+        </tbody>
+    
+    </table>        
+</div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
